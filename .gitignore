@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.agent-task-verifier/
+.DS_Store
+*.log
+AGENT_TASK_VERIFICATION_REPORT.md
+agent-task-verification-report.json
+*.tmp
+*.temp
+tmp/
+temp/

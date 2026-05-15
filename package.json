@@ -1,0 +1,50 @@
+{
+  "name": "agent-task-verifier",
+  "version": "0.1.0",
+  "description": "Local deterministic CLI that verifies AI coding agent changes before you trust, commit, merge, publish, or deploy them.",
+  "type": "module",
+  "bin": {
+    "agent-task-verifier": "dist/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stephenywilson/agent-task-verifier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stephenywilson/agent-task-verifier/issues"
+  },
+  "homepage": "https://github.com/stephenywilson/agent-task-verifier#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "package.json",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"const fs=require('fs'); const p='dist/cli.js'; const s=fs.readFileSync(p,'utf8'); if(!s.startsWith('#!')) fs.writeFileSync(p,'#!/usr/bin/env node\\n'+s); fs.chmodSync(p,0o755);\"",
+    "typecheck": "tsc --noEmit",
+    "smoke": "bash scripts/smoke.sh",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "ai",
+    "ai-agent",
+    "agent",
+    "cli",
+    "verification",
+    "verifier",
+    "code-review",
+    "git",
+    "security",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
