@@ -1,6 +1,15 @@
 # Agent Task Verifier
 
+[![npm version](https://img.shields.io/npm/v/agent-task-verifier.svg)](https://www.npmjs.com/package/agent-task-verifier)
+[![license](https://img.shields.io/npm/l/agent-task-verifier.svg)](LICENSE)
+[![GitHub release](https://img.shields.io/github/v/release/stephenywilson/agent-task-verifier)](https://github.com/stephenywilson/agent-task-verifier/releases)
+
 Verify what your AI coding agent changed before you trust it.
+
+```sh
+npm install -g agent-task-verifier
+npx agent-task-verifier@latest --help
+```
 
 ## What It Is
 
@@ -15,7 +24,6 @@ AI coding agents can modify many files quickly, but review is still the bottlene
 ## Quick Start
 
 ```sh
-npm install -g agent-task-verifier
 agent-task-verifier init
 agent-task-verifier verify
 ```
